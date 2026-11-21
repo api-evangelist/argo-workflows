@@ -3836,7 +3836,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-06T143934.yml:
+  kin/checks-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -3908,6 +3908,9 @@ artifacts:
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   openapi/_original/argo-workflows-openapi.json:
     method: harvested
     evidence: the same operations as https://raw.githubusercontent.com/argoproj/argo-workflows/main/api/openapi-spec/swagger.json
@@ -3960,9 +3963,6 @@ artifacts:
   security/argo-workflows-domain-security.yml:
     method: unknown
     evidence: no authorship recorded
-  sla/argo-workflows-sla.yml:
-    method: generated
-    evidence: declared in the artifact
   terms/argo-workflows-terms-of-service.yml:
     method: harvested
     evidence: declared in the artifact
